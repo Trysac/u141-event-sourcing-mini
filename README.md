@@ -34,7 +34,7 @@ assert new_version == 1 and events[0].data["total"] == 50
 
 Errors (class `EventStoreError`) use codes: `concurrency_conflict`, `invalid_stream_id`, `invalid_event`, `event_too_large`, `store_full`, `snapshot_mismatch`, `in_transaction`.
 
-## Why not <best-known alternative>?
+## Why not an existing alternative?
 
 A few hundred lines with exact concurrency rules and a stdlib SQLite backend for small services and teaching, rather than the heavyweight architecture of `eventsourcing` or `EventStoreDB`.
 
